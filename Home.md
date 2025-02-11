@@ -1,4 +1,3 @@
-# Home
 ## **Team Information**
 ### **Team Name:** Team X
 ### **Team Members:**
