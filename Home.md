@@ -12,10 +12,10 @@
 
 # Meeting Notes
 ## **Meeting 1**
-   **Date:** 2025-02-06 
-   **Location:** Lailaw
-   **Meeting Mode**: In-person
-   **Participants**: All team members 
+   **Date:** 2025-02-06.
+   **Location:** Lailaw.
+   **Meeting Mode**: In-person.
+   **Participants**: All team members. 
 ### **Discussion Points:**
    1. Getting to Know Each Other
    - Everyone introduced themselves, sharing their background and skills
