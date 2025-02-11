@@ -12,8 +12,8 @@
 
 # Meeting Notes
 ## **Meeting 1**
-   **Date:** 2025-02-06.
-   **Location:** Lailaw.
+   **Date:** 2025-02-06  
+   **Location:** Lailaw  
    **Meeting Mode**: In-person.
    **Participants**: All team members. 
 ### **Discussion Points:**
