@@ -1,6 +1,6 @@
-## **Team Information**
-### **Team Name:** Team X
-### **Team Members:**
+# **Team Information**
+## **Team Name:** Team X
+## **Team Members:**
 - **Yihan zheng**
 - **Bingze Li**
 - **Taoyue Wang**
