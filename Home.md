@@ -1,5 +1,5 @@
 # **Team Information**
-## **Team Name:** Team X
+## **Team Name:** Team 27
 ## **Team Members:**
 - **Yihan zheng**
 - **Bingze Li**
@@ -7,10 +7,6 @@
 - **Yifan Ren**
 - **Chenyu Wang**
 
-### **Contact Information**
-- **Team Email:**
-- **GitHub Repository:**
-- **Slack Channel:**
 
 ---
 
@@ -19,9 +15,10 @@
 📅 **Date:** 2025-02-06 
 📍 **Location:** Lailaw
 ### **Discussion Points:**
+      123
 
 
-### **Task Distribution:**
+
 
 
 📌 **Next Meeting Date:** 2025-02
